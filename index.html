@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rajat ❤️ Pushpa | Wedding Invitation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      background:
+        radial-gradient(circle at top, rgba(255,215,0,0.18), transparent 60%),
+        linear-gradient(to bottom, #3b0a0a, #7b1e1e, #fdf3e7);
+      color: #3a1a1a;
+      text-align: center;
+    }
+
+    header {
+      padding: 90px 20px 70px;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.3));
+      color: #fff;
+    }
+
+    header h1 {
+      font-size: 3.2rem;
+      letter-spacing: 5px;
+      color: #ffd700;
+      margin-bottom: 10px;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.8);
+    }
+
+    header p {
+      font-size: 1.3rem;
+      color: #ffe8c7;
+    }
+
+    .divider {
+      margin: 50px auto;
+      width: 120px;
+      height: 4px;
+      background: linear-gradient(to right, #d4af37, #fff3b0, #d4af37);
+      border-radius: 5px;
+    }
+
+    .video-section {
+      padding: 40px 20px;
+    }
+
+    .video-frame {
+      max-width: 420px;
+      aspect-ratio: 9 / 16;
+      margin: auto;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 6px solid #d4af37;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.45);
+      background: #000;
+    }
+
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .tap-sound {
+      margin-top: 12px;
+      font-size: 1rem;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .story {
+      max-width: 850px;
+      margin: 80px auto;
+      padding: 55px 35px;
+      background: rgba(255, 248, 240, 0.97);
+      border-radius: 26px;
+      border: 2px solid #d4af37;
+      font-size: 1.15rem;
+      line-height: 1.9;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      padding: 40px 20px;
+      background: linear-gradient(to right, #5c0f0f, #8b1a1a);
+      color: #ffe8c7;
+    }
+
+    footer span {
+      color: #ffd700;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.4rem;
+      }
+
+      .video-frame {
+        max-width: 320px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>RAJAT WEDS PUSHPA</h1>
+  <p>Our Wedding Celebration • 5 March 2026</p>
+</header>
+
+<div class="divider"></div>
+
+<section class="video-section">
+  <div class="video-frame">
+    <video id="weddingVideo"
+           autoplay
+           muted
+           playsinline
+           controls
+           poster="thumbnail.jpg">
+      <source src="C:\Users\ASUS\OneDrive\Desktop\New folder\Video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="tap-sound" id="soundText">
+    Tap anywhere on video to enable sound 🔊
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="story">
+  <p>
+    Two hearts. One destiny. ✨<br><br>
+    With immense joy and heartfelt blessings, the families of
+    <strong>Rajat</strong> and <strong>Pushpa</strong> invite you to
+    celebrate their sacred union on <strong>5 March 2026</strong>.<br><br>
+    Your presence will add warmth and happiness to our special day.
+  </p>
+</section>
+
+<footer>
+  Made with ❤️ by <span>Sinha Family</span>
+</footer>
+
+<script>
+  const video = document.getElementById("weddingVideo");
+  const text = document.getElementById("soundText");
+
+  // Ensure autoplay works
+  window.addEventListener("load", () => {
+    video.play().catch(() => {});
+  });
+
+  // Unmute on user interaction
+  video.addEventListener("click", () => {
+    video.muted = false;
+    video.volume = 1.0;
+    text.innerText = "Sound Enabled 🔊";
+  });
+</script>
+
+</body>
+</html>
